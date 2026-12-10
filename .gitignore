@@ -1,10 +1,9 @@
 data/
 models/
 submissions/
-*.npz
-*.zip
-*.pt
-*.pth
 __pycache__/
-.ipynb_checkpoints/
-.venv/
+*.pyc
+*.pt
+*.npy
+*.joblib
+*.npz
